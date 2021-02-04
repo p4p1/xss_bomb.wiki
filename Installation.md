@@ -1,0 +1,1 @@
+## Here will be how to setup and install the backend and how to compile the front-end
