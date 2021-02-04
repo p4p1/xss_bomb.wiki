@@ -1,9 +1,10 @@
 ## How do I contribute?
 
-If you wish to contribute there are 2 simple rules to follow
+If you wish to contribute there are 3 simple rules to follow
 
  - Keep the same coding style as I put in place
  - No trailing characters
+ - Maximum 80 chars per line
 
 I will accept any pull request that add new functionality or fix issues :)
 
