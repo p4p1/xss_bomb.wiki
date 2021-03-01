@@ -13,7 +13,7 @@ To work with this api you mostly will use the /api/:api_id endpoint. This endpoi
 | /user/get_notifications    | GET     |                                                          | Get all of the notifications your account is tied to  |
 | /user/get_notification/:id | GET     |                                                          | Get a of the notifications your account is tied to          |
 | /user/get_code             | GET     |                                                          | Get the  user supplied source code          |
-| /user/set_code             | GET     |                                                          | Set the  user supplied source code          |
+| /user/set_code             | POST    | { 'code': '' }                                           | Set the  user supplied source code          |
 | /user/change_username      | POST    | { 'username': '' }                                       | Change your username to the one provided in the form  |
 | /user/change_password      | POST    | { 'password': '' }                                       | Change your password to the one provided in the form  |
 | /api/:api_id               | GET     |                                                          | The request that has to be done by the target to get notified  |
