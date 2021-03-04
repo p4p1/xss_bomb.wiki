@@ -20,3 +20,12 @@ xss_bomb/
 ├── public_instances.json   # The file with approved servers that can be used by the front-end
 └── README.md
 ```
+
+### Screenshots
+<img src="https://raw.githubusercontent.com/p4p1/xss_bomb/main/assets/pick_server.jpg" align="left" height="550" width="250" >
+<img src="https://raw.githubusercontent.com/p4p1/xss_bomb/main/assets/login.jpg" align="left" height="550" width="250" >
+<img src="https://raw.githubusercontent.com/p4p1/xss_bomb/main/assets/inspect_requests.jpg" align="left" height="550" width="250" >
+<img src="https://raw.githubusercontent.com/p4p1/xss_bomb/main/assets/navbar.jpg" align="left" height="550" width="250" >
+<img src="https://raw.githubusercontent.com/p4p1/xss_bomb/main/assets/edit_code.jpg" align="left" height="550" width="250" >
+<img src="https://raw.githubusercontent.com/p4p1/xss_bomb/main/assets/profile_page.jpg" align="left" height="550" width="250" >
+<img src="https://raw.githubusercontent.com/p4p1/xss_bomb/main/assets/save_del_request.jpg" align="left" height="550" width="250" >
