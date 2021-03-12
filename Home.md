@@ -15,6 +15,10 @@ xss_bomb/
 │   └── [Source Code]
 ├── backend/                # The source code of the back-end
 │   └── [Node Js Source Code]
+├── data/                   # Folder containing the database
+│   └── [Database Raw Files]
+├── logs/                   # Folder containing the log file with every requests
+│   └── xss_bomb.log
 ├── docker-compose.yml      # The Docker file used to launch the database and back-end
 ├── LICENSE
 ├── public_instances.json   # The file with approved servers that can be used by the front-end
