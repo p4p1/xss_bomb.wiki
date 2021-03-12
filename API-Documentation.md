@@ -2,6 +2,9 @@
 
 To work with this api you mostly will use the /api/:api_id endpoint. This endpoint is the one that will send you a notification when it receives a request.
 
+### Postman
+[View on postman - https://documenter.getpostman.com/view/10616927/Tz5p6y9A](https://documenter.getpostman.com/view/10616927/Tz5p6y9A)
+
 ### The different endpoints
 
 | Route                   | Method  | Parameters                                               | Description                                           |
