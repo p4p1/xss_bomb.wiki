@@ -14,7 +14,8 @@ To install the backend it is very straight forward. Navigate to the backend fold
 ./cert.pem    # The full key chain
 ```
 
-After adding those two files at the root of the backend you can then move back to the root of the repository and here you have to run
+After adding those two files at the root of the backend you can then move back to the root of the repository and edit the .env file
+and edit the secret. From here you have to run
 ```
 $ docker-compose up --build -d
 ```
